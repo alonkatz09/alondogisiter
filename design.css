@@ -782,3 +782,7 @@ footer a { color: #d5c2ad; }
   .hero-content { padding-top: 14vh !important; }
 }
 @media (max-width: 800px) { .hero-content { padding-top: 6vh !important; } }
+@media (max-width: 800px) {
+  .nav-cta { padding: 5px 9px !important; font-size: .8rem !important; }
+  .nav-cta svg, .nav-cta img { width: 14px !important; height: 14px !important; }
+}
