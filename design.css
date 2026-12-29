@@ -814,3 +814,4 @@ footer a { color: #d5c2ad; }
   .hero-buttons .btn-primary, .hero-buttons .btn-secondary { font-size: .72rem !important; padding: 4px 8px !important; }
 }
 @media (max-width: 800px) { .hero h1 { font-size: clamp(2.2rem, 9.2vw, 3.8rem) !important; } }
+@media (max-width: 800px) { .hero h1 { font-size: clamp(1.9rem, 8vw, 3.2rem) !important; } }
