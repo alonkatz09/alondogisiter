@@ -806,3 +806,6 @@ footer a { color: #d5c2ad; }
 @media (max-width: 800px) {
   .hero-buttons .btn-primary, .hero-buttons .btn-secondary { font-size: .78rem !important; padding: 5px 9px !important; }
 }
+@media (max-width: 800px) { .hero-content { padding-top: 0 !important; margin-top: -4vh !important; } }
+@media (max-width: 800px) { .hero-content { margin-top: -12vh !important; } }
+@media (max-width: 800px) { .hero-content { margin-top: -8vh !important; } }
