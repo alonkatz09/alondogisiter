@@ -781,3 +781,4 @@ footer a { color: #d5c2ad; }
   .hero { min-height: 112vw !important; }
   .hero-content { padding-top: 14vh !important; }
 }
+@media (max-width: 800px) { .hero-content { padding-top: 6vh !important; } }
