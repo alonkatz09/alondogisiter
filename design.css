@@ -768,3 +768,12 @@ footer a { color: #d5c2ad; }
   .icon-circle { border-radius: 10px !important; }
   .testi-avatar, .testi-avatar img { border-radius: 50% !important; }
 }
+
+/* Mobile: menu like the other sites, hero tighter */
+@media (max-width: 800px) {
+  .navbar { direction: rtl; }
+  .project-menu { order: 1; }
+  .nav-cta { order: 3; }
+  .hero { min-height: 100vw !important; }
+  .hero-content { padding-top: 9vh !important; }
+}
