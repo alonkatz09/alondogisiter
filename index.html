@@ -1251,17 +1251,30 @@
     .about-stats { justify-content: center; width: 100%; }
   }
 </style>
+<link rel="stylesheet" href="design.css?v=14">
 </head>
 <body>
 
 <nav class="navbar" id="navbar">
-  <a href="#" class="nav-logo">אלון כץ | דוגסיטר</a>
+  <a href="#home" class="nav-logo">אלון כץ | דוגסיטר</a>
   <ul class="nav-links">
     <li><a href="#about">עלי</a></li>
     <li><a href="#services">שירותים</a></li>
     <li><a href="#testimonials">המלצות</a></li>
+    <li><a href="#process">איך זה עובד</a></li>
     <li><a href="#faq">שאלות</a></li>
   </ul>
+  <details class="project-menu">
+    <summary aria-label="פתיחת תפריט"><span></span><span></span><span></span></summary>
+    <nav aria-label="ניווט בנייד">
+      <a href="#about" onclick="this.closest('details').open=false">עלי</a>
+      <a href="#services" onclick="this.closest('details').open=false">שירותים</a>
+      <a href="#testimonials" onclick="this.closest('details').open=false">המלצות</a>
+      <a href="#process" onclick="this.closest('details').open=false">איך זה עובד</a>
+      <a href="#faq" onclick="this.closest('details').open=false">שאלות</a>
+      <a href="#contact" onclick="this.closest('details').open=false">יצירת קשר</a>
+    </nav>
+  </details>
   <a href="https://wa.me/972584846272" class="nav-cta" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.104.547 4.098 1.508 5.836L0 24l6.335-1.652A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.892 0-3.652-.523-5.163-1.426l-.37-.22-3.762.982.997-3.666-.24-.378A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
     ווטסאפ
@@ -1271,23 +1284,13 @@
 
 <section class="hero grain" id="home">
   <div class="hero-bg">
-    <video class="hero-video" id="heroVideo" autoplay muted loop playsinline>
+    <video class="hero-video" id="heroVideo" autoplay muted loop playsinline poster="photo.webp" aria-hidden="true">
       <source src="https://www.pexels.com/download/video/8730841/" type="video/mp4">
     </video>
     <div class="hero-parallax-layer" id="heroOverlay"></div>
   </div>
-  <div class="hero-paws" aria-hidden="true">
-    <span class="paw">🐾</span><span class="paw">🐾</span><span class="paw">🐾</span>
-    <span class="paw">🐾</span><span class="paw">🐾</span><span class="paw">🐾</span>
-  </div>
   <div class="hero-content">
-    <div class="hero-badge">⭐ 100% שביעות רצון</div>
     <h1>החבר הכי טוב של הכלב שלכם –<br><em>כשתסעו או כשתהיו בעבודה!</em></h1>
-    <p class="hero-sub">
-      אלון כץ, דוגסיטר מסור ואוהב.<br>
-      שירות אישי, אחראי ומלא באהבה.
-      <span class="hero-location">בית יצחק-שער חפר</span>
-    </p>
     <div class="hero-buttons">
       <a href="https://wa.me/972584846272" class="btn-primary" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.104.547 4.098 1.508 5.836L0 24l6.335-1.652A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.892 0-3.652-.523-5.163-1.426l-.37-.22-3.762.982.997-3.666-.24-.378A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
@@ -1308,16 +1311,15 @@
       <div class="about-photo-wrap reveal">
         <div class="about-blob" aria-hidden="true"></div>
         <div class="about-photo-ring">
-          <img src="photo.png" alt="אלון כץ – דוגסיטר" class="about-img"
+          <img src="photo.webp" alt="אלון כץ – דוגסיטר" class="about-img"
                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
           <div class="about-img-placeholder" style="display:none;">
             <span>תמונת פרופיל</span>
-            <p style="font-size:0.9rem;font-weight:400;">photo.png</p>
+            <p style="font-size:0.9rem;font-weight:400;">photo.webp</p>
           </div>
         </div>
       </div>
       <div class="about-text">
-        <span class="section-eyebrow reveal">קצת עלי</span>
         <h2 class="section-title reveal reveal-d1">נעים להכיר,<br>אני אלון</h2>
         <p class="reveal reveal-d2">היי, אני אלון כץ, בן 17 מבית יצחק. מאז שאני זוכר את עצמי, כלבים הם חלק בלתי נפרד מהחיים שלי. אני מכיר את השפה שלהם, יודע מה הם צריכים כדי להיות מאושרים, ומעל הכל – פשוט אוהב לבלות איתם.</p>
         <p class="reveal reveal-d3">הקמתי את שירות הדוגסיטינג שלי כדי לתת לתושבי האזור ראש שקט כשהם מחוץ לבית. אצלי הכלב שלכם לא סתם יקבל אוכל וטיול, הוא יקבל יחס חם של בן בית, משחקים, והרבה תשומת לב.</p>
@@ -1343,9 +1345,7 @@
 <section class="why" id="why">
   <div class="container">
     <div class="why-header">
-      <span class="section-eyebrow reveal">למה דוגסיטר</span>
       <h2 class="section-title reveal reveal-d1">למה לבחור בשירות<br>דוגסיטינג אישי?</h2>
-      <p class="section-sub reveal reveal-d2">כלב מאושר הוא כלב שמרגיש בבית. זה בדיוק מה שאני נותן.</p>
     </div>
     <div class="why-grid">
       <div class="why-card reveal reveal-d1">
@@ -1378,9 +1378,7 @@
 
 <section class="dog-gets grain" id="services">
   <div class="container">
-    <span class="section-eyebrow reveal">מה זה יתן לכלב</span>
     <h2 class="section-title reveal reveal-d1">מה הכלב שלכם<br>מקבל אצלי</h2>
-    <p class="section-sub reveal reveal-d2">כל כלב הוא עולם ומלואו. אצלי הוא מקבל יחס בהתאם.</p>
     <div class="gets-grid reveal">
       <div class="gets-card" style="--stagger: 0ms">
         <div class="icon-circle"><i data-lucide="footprints"></i></div>
@@ -1412,55 +1410,44 @@
 
 <section class="testimonials" id="testimonials">
   <div class="container">
-    <span class="section-eyebrow reveal">מה אומרים עלינו</span>
     <h2 class="section-title reveal reveal-d1">לקוחות<br>ממליצים</h2>
-    <p class="section-sub reveal reveal-d2">המילים של בעלי הכלבים שווות יותר מכל מה שאני יכול לספר.</p>
     <div class="testimonials-grid">
       <div class="testi-card reveal reveal-d1" style="--stagger: 80ms">
-        <div class="testi-quote-icon" aria-hidden="true">"</div>
-        <div class="testi-stars">
-          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-        </div>
+        <div class="testi-quote-icon" aria-hidden="true">“</div>
         <p class="testi-text">אלון טיפל בבאדי שלנו שבוע שלם כשהיינו בחו"ל. קיבלנו תמונות וסרטונים כל יום – הכלב נראה מאושר ורגוע. חזרנו הביתה עם כלב שמח ואנחנו עם ראש שקט. ממליצה בחום!</p>
         <div class="testi-author">
           <div class="testi-avatar" style="background:none;padding:0;overflow:hidden;">
-            <img src="michal.png" alt="מיכל ר." style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none';this.parentElement.textContent='מ';this.parentElement.style.background='linear-gradient(135deg,var(--sage),var(--forest))';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';">
+            <img src="michal.webp" alt="מיכל ר." style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none';this.parentElement.textContent='מ';this.parentElement.style.background='linear-gradient(135deg,var(--sage),var(--forest))';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';">
           </div>
           <div>
             <div class="testi-name">מיכל ר.</div>
-            <div class="testi-dog">🐕 באדי – לברדור 3 שנים</div>
+            <div class="testi-dog">באדי – לברדור 3 שנים</div>
           </div>
         </div>
       </div>
       <div class="testi-card reveal reveal-d2" style="--stagger: 180ms">
-        <div class="testi-quote-icon" aria-hidden="true">"</div>
-        <div class="testi-stars">
-          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-        </div>
+        <div class="testi-quote-icon" aria-hidden="true">“</div>
         <p class="testi-text">הגולדן שלנו סופר חרדתי עם זרים, אבל מפגש ההיכרות עם אלון שינה הכל. הוא ידע בדיוק איך להתנהל איתו בסבלנות. בפעם הראשונה שיצאנו, לא דאגנו ולו לרגע אחד.</p>
         <div class="testi-author">
           <div class="testi-avatar" style="background:none;padding:0;overflow:hidden;">
-            <img src="dan.png" alt="דן ושרה כ." style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none';this.parentElement.textContent='ד';this.parentElement.style.background='linear-gradient(135deg,var(--sage),var(--forest))';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';">
+            <img src="dan.webp" alt="דן ושרה כ." style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none';this.parentElement.textContent='ד';this.parentElement.style.background='linear-gradient(135deg,var(--sage),var(--forest))';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';">
           </div>
           <div>
             <div class="testi-name">דן ושרה כ.</div>
-            <div class="testi-dog">🐾 נאגי – גולדן רטריבר</div>
+            <div class="testi-dog">נאגי – גולדן רטריבר</div>
           </div>
         </div>
       </div>
       <div class="testi-card reveal reveal-d3" style="--stagger: 280ms">
-        <div class="testi-quote-icon" aria-hidden="true">"</div>
-        <div class="testi-stars">
-          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-        </div>
+        <div class="testi-quote-icon" aria-hidden="true">“</div>
         <p class="testi-text">מזה שנה שאלון מטייל עם לונה שלנו בכל בוקר. הוא תמיד בזמן, אחראי ואוהב. לונה כבר מחכה לו ליד הדלת כל בוקר. שירות פנטסטי מתוך אהבה אמיתית לכלבים.</p>
         <div class="testi-author">
           <div class="testi-avatar" style="background:none;padding:0;overflow:hidden;">
-            <img src="yael.png" alt="יעל ט." style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none';this.parentElement.textContent='י';this.parentElement.style.background='linear-gradient(135deg,var(--sage),var(--forest))';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';">
+            <img src="yael.webp" alt="יעל ט." style="width:100%;height:100%;object-fit:cover;border-radius:50%;" onerror="this.style.display='none';this.parentElement.textContent='י';this.parentElement.style.background='linear-gradient(135deg,var(--sage),var(--forest))';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';">
           </div>
           <div>
             <div class="testi-name">יעל ט.</div>
-            <div class="testi-dog">🐩 לונה – שפיץ לגדול</div>
+            <div class="testi-dog">לונה – שפיץ לגדול</div>
           </div>
         </div>
       </div>
@@ -1474,9 +1461,7 @@
 
 <section class="process" id="process">
   <div class="container">
-    <span class="section-eyebrow reveal">איך זה עובד</span>
     <h2 class="section-title reveal reveal-d1">מה אני אעשה<br>עם הכלב</h2>
-    <p class="section-sub reveal reveal-d2">תהליך פשוט ומסור, שמתחיל עוד לפני שנפרדים.</p>
     <div class="timeline" id="timeline">
       <div class="tl-item" style="--stagger: 0ms">
         <div class="tl-connector">
@@ -1486,7 +1471,7 @@
           <div class="tl-body-inner">
             <h3><i data-lucide="handshake"></i> מפגש היכרות מוקדם</h3>
             <p>מגיע אליכם (ללא תשלום) כדי להכיר אתכם ואת הכלב ולשמוע על ההרגלים שלו.</p>
-            <span class="tl-tag">🏠 בבית שלכם · חינם</span>
+            <span class="tl-tag">בבית שלכם · חינם</span>
           </div>
         </div>
       </div>
@@ -1498,7 +1483,7 @@
           <div class="tl-body-inner">
             <h3><i data-lucide="trees"></i> טיולים מותאמים</h3>
             <p>יוצאים לטבע היפה של המושב, שומרים על בטיחות מלאה ומקפידים על שתיית מים.</p>
-            <span class="tl-tag">🌿 הטבע של המושב</span>
+            <span class="tl-tag">הטבע של המושב</span>
           </div>
         </div>
       </div>
@@ -1510,7 +1495,7 @@
           <div class="tl-body-inner">
             <h3><i data-lucide="gamepad-2"></i> זמן משחק וחיבוקים</h3>
             <p>משחקי הבאה, משחקי חשיבה, או סתם התכרבלות מפנקת.</p>
-            <span class="tl-tag">🎾 כל יום ובכל מצב רוח</span>
+            <span class="tl-tag">כל יום ובכל מצב רוח</span>
           </div>
         </div>
       </div>
@@ -1522,7 +1507,7 @@
           <div class="tl-body-inner">
             <h3><i data-lucide="clipboard-check"></i> טיפול מסור</h3>
             <p>האכלה מדויקת, מים טריים, ומתן תרופות במידת הצורך.</p>
-            <span class="tl-tag">💊 כולל תרופות ופריקת אנרגיה</span>
+            <span class="tl-tag">כולל תרופות ופריקת אנרגיה</span>
           </div>
         </div>
       </div>
@@ -1532,9 +1517,7 @@
 
 <section class="faq" id="faq">
   <div class="container">
-    <span class="section-eyebrow reveal">שאלות נפוצות</span>
     <h2 class="section-title reveal reveal-d1">שאלות שתמיד שואלים</h2>
-    <p class="section-sub reveal reveal-d2">לא מצאתם את התשובה? תשלחו לי הודעה.</p>
     <div class="faq-list reveal reveal-d3">
       <div class="faq-item">
         <button class="faq-q" type="button" onclick="toggleFaq(this)">
@@ -1568,24 +1551,12 @@
   </div>
 </section>
 
-<section class="contact grain" id="contact">
+<section class="contact" id="contact">
   <div class="container">
-    <span class="section-eyebrow reveal">הרשמה</span>
     <h2 class="section-title reveal reveal-d1">בואו נשריין מקום<br>לחבר הכי טוב שלכם!</h2>
     <div class="contact-wrap">
-      <div class="contact-info reveal">
-        <h3>דברו איתי ישירות</h3>
-        <p>מעדיפים ווטסאפ? אני עונה מהר.<br>שלחו הודעה ואתחיל להכיר את הכלב שלכם.</p>
-        <a href="https://wa.me/972584846272" class="wa-big" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.104.547 4.098 1.508 5.836L0 24l6.335-1.652A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.892 0-3.652-.523-5.163-1.426l-.37-.22-3.762.982.997-3.666-.24-.378A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-          058-4846272 – ווטסאפ
-        </a>
-        <div class="contact-area-box">
-          <p>אזור שירות</p>
-          <p>בית יצחק-שער חפר והסביבה</p>
-        </div>
-      </div>
       <div class="form-shell reveal reveal-d2">
+        <div class="contact-card-top"><p>בית יצחק-שער חפר והסביבה</p><a href="https://wa.me/972584846272" target="_blank" rel="noopener">לדבר איתי בווטסאפ</a></div>
         <form id="contactForm" onsubmit="submitForm(event)">
           <div id="formFields">
             <div class="float-field req">
@@ -1623,21 +1594,23 @@
         </form>
       </div>
     </div>
-  </div>
-</section>
-
-<footer>
-  <p><strong style="color:rgba(255,255,255,0.85);">אלון כץ – דוגסיטר מקצועי</strong> | בית יצחק-שער חפר</p>
-  <p style="margin-top:8px;">
+    <footer class="contact-footer">
+  <p><strong>אלון כץ – דוגסיטר מקצועי</strong> | בית יצחק-שער חפר</p>
+  <p>
     ווטסאפ: <a href="https://wa.me/972584846272">058-4846272</a>
     &nbsp;|&nbsp;
     <a href="mailto:ALONKATZ09@GMAIL.COM">ALONKATZ09@GMAIL.COM</a>
   </p>
-  <p style="margin-top:10px;font-size:0.8rem;opacity:0.5;">כל הזכויות שמורות לאלון כץ © 2024</p>
+  <p>כל הזכויות שמורות לאלון כץ © 2024</p>
 </footer>
+  </div>
+</section>
+
+
 
 <a href="https://wa.me/972584846272" class="float-wa" target="_blank" rel="noopener" title="שלחו לי הודעה">
-  <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.104.547 4.098 1.508 5.836L0 24l6.335-1.652A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.892 0-3.652-.523-5.163-1.426l-.37-.22-3.762.982.997-3.666-.24-.378A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+  
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.104.547 4.098 1.508 5.836L0 24l6.335-1.652A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.892 0-3.652-.523-5.163-1.426l-.37-.22-3.762.982.997-3.666-.24-.378A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
   <span class="float-wa-text">ווטסאפ</span>
 </a>
 
@@ -1650,11 +1623,6 @@
       scrollTicking = true;
       requestAnimationFrame(() => {
         document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
-        const video = document.getElementById('heroVideo');
-        if (video) {
-          const y = Math.min(window.scrollY * 0.12, 120);
-          video.style.transform = `scale(1.08) translateY(${y}px)`;
-        }
         scrollTicking = false;
       });
     }
@@ -1672,10 +1640,6 @@
         if (counter) animateCounter(counter, parseInt(counter.dataset.count, 10));
       }
 
-      if (el.id === 'timeline') {
-        el.querySelectorAll('.tl-item').forEach(item => item.classList.add('visible'));
-      }
-
       if (el.classList.contains('gets-grid')) {
         el.querySelectorAll('.gets-card').forEach(card => card.classList.add('visible'));
       }
@@ -1684,7 +1648,41 @@
 
   document.querySelectorAll('.reveal, .form-shell, .contact-info, .gets-grid, .about-stats, .testi-card').forEach(el => revealObs.observe(el));
   const timeline = document.getElementById('timeline');
-  if (timeline) revealObs.observe(timeline);
+  if (timeline) {
+    const items = [...timeline.querySelectorAll('.tl-item')];
+    const nodes = items.map(item => item.querySelector('.tl-num'));
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let timelineFrame = 0;
+    function updateTimeline() {
+      timelineFrame = 0;
+      const rail = timeline.getBoundingClientRect();
+      const centers = nodes.map(node => {
+        const rect = node.getBoundingClientRect();
+        return rect.top + rect.height / 2 - rail.top;
+      });
+      const start = centers[0];
+      const length = centers[centers.length - 1] - start;
+      const focus = window.innerHeight * .68 - rail.top;
+      const filled = Math.max(0, Math.min(length, focus - start));
+      timeline.style.setProperty('--rail-start', start + 'px');
+      timeline.style.setProperty('--rail-length', length + 'px');
+      timeline.style.setProperty('--rail-filled', filled + 'px');
+      items.forEach((item, index) => {
+        const active = reducedMotion.matches || centers[index] <= focus;
+        item.classList.toggle('step-active', active);
+        item.classList.add('visible');
+      });
+    }
+    function scheduleTimeline() {
+      if (!timelineFrame) timelineFrame = requestAnimationFrame(updateTimeline);
+    }
+    window.addEventListener('scroll', scheduleTimeline, { passive: true });
+    window.addEventListener('resize', scheduleTimeline);
+    window.addEventListener('load', scheduleTimeline);
+    if (document.fonts) document.fonts.ready.then(scheduleTimeline);
+    timeline.classList.add('timeline-ready');
+    scheduleTimeline();
+  }
 
   function animateCounter(el, target, duration = 2000) {
     const start = performance.now();
