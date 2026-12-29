@@ -809,3 +809,4 @@ footer a { color: #d5c2ad; }
 @media (max-width: 800px) { .hero-content { padding-top: 0 !important; margin-top: -4vh !important; } }
 @media (max-width: 800px) { .hero-content { margin-top: -12vh !important; } }
 @media (max-width: 800px) { .hero-content { margin-top: -8vh !important; } }
+@media (max-width: 800px) { .hero-content { margin-top: -14vh !important; } }
