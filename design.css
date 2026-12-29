@@ -651,3 +651,20 @@ footer a { color: #d5c2ad; }
 @media (max-width: 700px) {
   .hero h1 { font-size: 5.8vw; }
 }
+
+/* Mobile: near-square hero, much smaller hero buttons, smaller radii everywhere. */
+@media (max-width: 800px) {
+  .hero { min-height: 96vw; }
+  .hero .btn, .hero a[class*="btn"], .hero-buttons a, .hero-cta a {
+    padding: 9px 16px !important;
+    font-size: .92rem !important;
+    border-radius: 10px !important;
+    gap: 7px;
+  }
+  *, *::before, *::after { border-radius: 10px !important; }
+  .hero, section, header, footer, .contact, .faq, .process, .why, .testimonials { border-radius: 0 !important; }
+  img { border-radius: 12px !important; }
+  button, input, select, textarea { border-radius: 8px !important; }
+  .float-wa { border-radius: 50% !important; }
+  .tl-num { border-radius: 50% !important; }
+}
