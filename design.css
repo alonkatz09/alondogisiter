@@ -786,3 +786,8 @@ footer a { color: #d5c2ad; }
   .nav-cta { padding: 5px 9px !important; font-size: .8rem !important; }
   .nav-cta svg, .nav-cta img { width: 14px !important; height: 14px !important; }
 }
+@media (max-width: 800px) {
+  .nav-cta-text { display: none; }
+  .nav-cta { padding: 7px 9px !important; }
+  .nav-cta svg { width: 18px !important; height: 18px !important; }
+}
