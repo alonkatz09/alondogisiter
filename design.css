@@ -795,3 +795,14 @@ footer a { color: #d5c2ad; }
   .hero { min-height: 125vw !important; }
   .hero-content { padding-top: 2vh !important; }
 }
+@media (max-width: 800px) {
+  .hero-buttons { flex-direction: row !important; flex-wrap: nowrap !important; gap: 8px !important; }
+  .hero-buttons .btn-primary, .hero-buttons .btn-secondary {
+    padding: 6px 10px !important;
+    font-size: .82rem !important;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 800px) {
+  .hero-buttons .btn-primary, .hero-buttons .btn-secondary { font-size: .78rem !important; padding: 5px 9px !important; }
+}
