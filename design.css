@@ -668,3 +668,6 @@ footer a { color: #d5c2ad; }
   .float-wa { border-radius: 50% !important; }
   .tl-num { border-radius: 50% !important; }
 }
+@media (max-width: 800px) {
+  .hero-buttons a { padding: 8px 14px !important; font-size: .88rem !important; }
+}
